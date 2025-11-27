@@ -12,8 +12,14 @@ __pycache__/
 # Data and model assets
 data/
 hf_cache/
-outputs/
 
 # OS clutter
 .DS_Store
 Thumbs.db
+
+outputs/
+*.safetensors
+
+data/
+*.pdf
+
