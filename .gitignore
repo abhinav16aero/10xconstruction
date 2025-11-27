@@ -1,0 +1,19 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+.Python
+
+# Env and tooling
+.venv/
+.env
+.idea/
+.vscode/
+
+# Data and model assets
+data/
+hf_cache/
+outputs/
+
+# OS clutter
+.DS_Store
+Thumbs.db
