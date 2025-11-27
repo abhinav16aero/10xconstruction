@@ -17,7 +17,6 @@ hf_cache/
 .DS_Store
 Thumbs.db
 
-outputs/
 *.safetensors
 
 data/
